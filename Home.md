@@ -16,3 +16,10 @@ Welcome to the grad-projects wiki!
 * mean.io stack
 * Authentication/authorisation (OAuth2)
 * Using other HTTP RESTful APIs. (Could call API of previous project).
+
+# Project ideas
+
+* TODO
+* Twitter
+* Hangouts
+* E-commerce (1 page, filters, product grid, cart)
