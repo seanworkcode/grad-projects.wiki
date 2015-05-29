@@ -26,3 +26,4 @@ Welcome to the grad-projects wiki!
 * IMDb
 
 * Back-end that needs to ingest data from another web service and store it for indexing.
+* Front-end for searching and filtering products. CRUD cart.
