@@ -24,3 +24,5 @@ Welcome to the grad-projects wiki!
 * Hangouts
 * E-commerce (1 page, filters, product grid, cart)
 * IMDb
+
+* Back-end that needs to ingest data from another web service and store it for indexing.
