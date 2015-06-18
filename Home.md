@@ -4,10 +4,13 @@ Welcome to the grad-projects wiki!
 
 1. Codewars
 1. Fork Vanilla JS project and add features. Project is [TODO list](https://github.com/joebandenburg/todo-grad-project).
-1. Vanilla JS project from scratch. Project is post voting app ala reddit or bash.org. Users can vote on posts only once. Vanilla JS.
-1. Fork AngularJS project and add features. Project is a front-end for 3rd party API (e.g. YouTube, Twitter, Github).
+1. Vanilla JS project from scratch. Using TODO project as reference for tech. Copying superficially different thing (reddit or bash.org). We need to ensure that they pick a suitable thing to copy (could be subset of features of something more complex).
+1. Fork vanilla JS project. Project is Hangouts. Spec for old stuff (CRUD). We implement new stuff: authentication, database. They add more features using existing todo knowledge, i.e. more DB models, richer restful API and OAUTH. 
+1. Fork AngularJS project and add existing features (db, rest, auth). Project is e-commerce. Lots of state client side (product list, filters, cart, etc.). We do bare bones angular stuff.
+
+1. Project is a front-end for 3rd party API (e.g. YouTube, Twitter, Github, Outlook).
 1. AngularJS project from scratch. Project is either remake TODO list or use another 3rd party API.
-1. Project is Twitter clone.
+1. Project is Twitter clone. No specs from us. We are pretty much just POs at this point.
 
 # Backend ideas
 
