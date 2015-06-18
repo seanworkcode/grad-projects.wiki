@@ -22,7 +22,7 @@ Welcome to the grad-projects wiki!
 * Twitter
 * Hangouts
 * E-commerce (1 page, filters, product grid, cart)
+** Back-end that needs to ingest data from another web service and store it for indexing.
+** Front-end for searching and filtering products. CRUD cart.
 * IMDb
-
-* Back-end that needs to ingest data from another web service and store it for indexing.
-* Front-end for searching and filtering products. CRUD cart.
+* Forum (Login, posts, replies)
