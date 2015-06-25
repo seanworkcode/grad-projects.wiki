@@ -1,0 +1,1 @@
+* On individual projects, if someone finishes early, then we should encourage them to spend their time helping the others finish. This builds teamwork. The alternative would be to find them something more to do, but that only increases the skill disparity.
