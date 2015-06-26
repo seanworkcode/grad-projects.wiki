@@ -3,6 +3,7 @@ Welcome to the grad-projects wiki!
 # Projects
 
 1. Codewars
+1. Codecademy http://www.codecademy.com/en/learn
 1. Fork Vanilla JS project and add features. Project is [TODO list](https://github.com/joebandenburg/todo-grad-project).
 1. Vanilla JS project from scratch. Using TODO project as reference for tech. Copying superficially different thing (reddit or bash.org). We need to ensure that they pick a suitable thing to copy (could be subset of features of something more complex).
 1. Reimplement TODO frontend in Angular.
