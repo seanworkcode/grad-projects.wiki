@@ -4,7 +4,7 @@ Welcome to the grad-projects wiki!
 
 1. Codewars
 1. Codecademy http://www.codecademy.com/en/learn
-1. [TODO list](https://github.com/seanworkcode/todo-grad-project).
+1. Extend a TODO list management web app
   * Start by forking the project (see this [detailed guide](https://github.com/seanworkcode/todo-grad-project/wiki/Forking-Guide).
   * Then complete the [tasks](https://github.com/seanworkcode/todo-grad-project/wiki/Tasks).
 1. Vanilla JS project from scratch. Using TODO project as reference for tech. Copying superficially different thing (reddit or bash.org). We need to ensure that they pick a suitable thing to copy (could be subset of features of something more complex).
