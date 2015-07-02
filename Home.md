@@ -4,7 +4,9 @@ Welcome to the grad-projects wiki!
 
 1. Codewars
 1. Codecademy http://www.codecademy.com/en/learn
-1. Fork Vanilla JS project and add features. Project is [TODO list](https://github.com/joebandenburg/todo-grad-project).
+1. [TODO list](https://github.com/seanworkcode/todo-grad-project).
+  * Start by forking the project (see this [detailed guide](https://github.com/seanworkcode/todo-grad-project/wiki/Forking-Guide).
+  * Then complete the [tasks](https://github.com/seanworkcode/todo-grad-project/wiki/Tasks).
 1. Vanilla JS project from scratch. Using TODO project as reference for tech. Copying superficially different thing (reddit or bash.org). We need to ensure that they pick a suitable thing to copy (could be subset of features of something more complex).
 1. Reimplement TODO frontend in Angular.
 1. Fork Angular project. Project is Hangouts. Spec for old stuff (CRUD). We implement new stuff: authentication, database. They add more features using existing todo knowledge, i.e. more DB models, richer restful API and OAUTH. 
