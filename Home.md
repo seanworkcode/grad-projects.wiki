@@ -4,33 +4,35 @@ Welcome to the grad-projects wiki!
 
 1. Codewars
 1. Codecademy http://www.codecademy.com/en/learn
-1. Extend a TODO list management web app
+1. Extend a todo list management web app
   * Start by forking the project (see this [detailed guide](https://github.com/seanworkcode/todo-grad-project/wiki/Forking-Guide).
   * Then complete the [tasks](https://github.com/seanworkcode/todo-grad-project/wiki/Tasks).
-1. Vanilla JS project from scratch. Using TODO project as reference for tech. Copying superficially different thing (reddit or bash.org). We need to ensure that they pick a suitable thing to copy (could be subset of features of something more complex).
-1. Reimplement TODO frontend in Angular.
-1. Fork Angular project. Project is Hangouts. Spec for old stuff (CRUD). We implement new stuff: authentication, database. They add more features using existing todo knowledge, i.e. more DB models, richer restful API and OAUTH. 
-1. Fork AngularJS project and add existing features (db, rest, auth). Project is e-commerce. Lots of state client side (product list, filters, cart, etc.). We do bare bones angular stuff.
+  * The final project should have a fully featured UI similar to [TodoMVC](http://todomvc.com/examples/vanillajs/).
+  * This is a solo project.
+1. Reimplement the todo frontend in Angular.
+  * Start by rebasing the angular app onto their `master` branch.
+1. Extend a Hangouts-like asynchronous chat web app.
+  * Start by [forking the project](https://github.com/seanworkcode/chat-grad-project/wiki/Forking-Guide).
+  * Follow the [task list](https://github.com/seanworkcode/chat-grad-project/wiki/Tasks).
+  * The forked project provides them with the basic elements of new concepts: MongoDB integration and OAuth2 authentication with GitHub integration.
 
-1. Project is a front-end for 3rd party API (e.g. YouTube, Twitter, Github, Outlook).
-1. AngularJS project from scratch. Project is either remake TODO list or use another 3rd party API.
-1. Project is Twitter clone. No specs from us. We are pretty much just POs at this point.
+# Other project ideas
 
-# Backend ideas
+* E-commerce web app
+  * Lots of state in the frontend to manage (filters, shopping cart)
+  * Back-end could ingest data from another web service and store it for indexing.
+* Integrate with a 3rd party API (e.g. YouTube, Twitter, Github, Outlook).
+* Twitter clone
+  * No specs from us. We are pretty much just POs at this point.
+* IMDb clone
+* Forum (Login, posts, replies)
+
+# Technology ideas
 
 * Fulltext search (Elasticsearch)
 * Cloud (AWS, Azure)
 * mean.io stack
-* Authentication/authorisation (OAuth2)
-* Using other HTTP RESTful APIs. (Could call API of previous project).
 
-# Project ideas
+# Open questions
 
-* TODO
-* Twitter
-* Hangouts
-* E-commerce (1 page, filters, product grid, cart)
-  * Back-end that needs to ingest data from another web service and store it for indexing.
-  * Front-end for searching and filtering products. CRUD cart.
-* IMDb
-* Forum (Login, posts, replies)
+* When do they start working as a team?
